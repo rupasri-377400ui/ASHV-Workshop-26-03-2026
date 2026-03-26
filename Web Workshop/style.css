@@ -1,0 +1,18 @@
+button{
+    color: rgb(255, 0, 221);
+}
+h1{
+    color: rgb(255, 0, 21);
+}
+h2{
+    color: rgb(174, 0, 255);
+    background-clip: border-box;
+}
+.container{
+    border: 2px dotted;
+    color: blue;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 150px;
+}
